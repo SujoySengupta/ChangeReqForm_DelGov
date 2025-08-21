@@ -21,6 +21,7 @@ public class DBConnector {
 	private static final String USER = "root";
 	private static final String PASSWORD = "sujoy";
 
+
 	public static String getURL() {
 		return URL;
 	}
