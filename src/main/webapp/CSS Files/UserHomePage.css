@@ -1,0 +1,97 @@
+@charset "UTF-8";
+/* Importing Microsoft Fluent Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap');
+
+/* General page styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f3f3f3;
+    color: #323232;
+}
+
+/* Header styling */
+.header {
+    text-align: center;
+    background: linear-gradient(90deg, #0078D4, #005A9E);
+    color: white;
+    padding: 24px 0;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.header h1, .header h3, .header p {
+    margin: 5px;
+}
+
+/* Table styling */
+.styled-table {
+    width: 95%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.styled-table th, .styled-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.styled-table th {
+    background: #0078D4;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.styled-table tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+.styled-table tr:hover {
+    background: rgba(0, 120, 212, 0.1);
+    transition: 0.3s ease-in-out;
+}
+
+/* Button styling */
+button {
+    background: #0078D4;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #005A9E;
+}
+
+/* Status indicators */
+span[style*="color: blue"] {
+    font-weight: bold;
+    color: #0078D4 !important;
+}
+
+span[style*="color: green"] {
+    font-weight: bold;
+    color: #28a745 !important;
+}
+
+span[style*="color: red"] {
+    font-weight: bold;
+    color: #DC3545 !important;
+}
+
+/* Accessibility improvements */
+button:focus, a:focus, input:focus {
+    outline: 3px solid #005A9E;
+}
